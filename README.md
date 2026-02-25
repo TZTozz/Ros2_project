@@ -1,6 +1,9 @@
-# Assignment2_rt package
+# Mobile_pilot package
 ## Overview
-`assignment2_rt` is a ROS2 package designed to control a mobile robot and prevent collisions with obstacle in a simulation environment.
+`mobile_pilot` is a ROS2 package designed to control a mobile robot and prevent collisions with obstacle in a simulation environment.
+
+<img width="1849" height="846" alt="Gazebo" src="https://github.com/user-attachments/assets/fab9ac81-c7c3-4817-9e3e-137c98bb04bb" />
+
 
 ### Features
 - Set a linear and angular velocity for the robot
@@ -21,9 +24,9 @@ mkdir -p ~/ros_ws/src
 ### Clone the package
 ```
 cd ~/ros_ws/src
-git clone https://github.com/TZTozz/Assignment1_rt.git
+git clone https://github.com/TZTozz/Ros2_project.git
 cd ..
-colcon build --packages-select assignment1_rt
+colcon build --packages-select mobile_pilot bme_gazebo_sensors-main turtlesim_custom_msgs
 ```
 
 ## Usage
